@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../services/db_service.dart';
-import 'add_medicine_screen.dart';
+import '../screens/add_medicine_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   @override
@@ -40,7 +40,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   child: ListTile(
                     title: Text(medicines[index]['name']),
                     subtitle: Text(
-                        "${medicines[index]['dosage']} - ${medicines[index]['time']}"),
+                        "${medicines[index]['dosage']} - ${medicines[index]['time']} (${medicines[index]['days']} days)"),
                     trailing: IconButton(
                       icon: const Icon(Icons.delete, color: Colors.red),
                       onPressed: () =>

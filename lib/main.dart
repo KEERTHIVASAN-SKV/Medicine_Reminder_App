@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
 import 'screens/home_screen.dart';
 import 'services/notification_service.dart';
+import 'services/db_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  
+  // Initialize database for desktop platforms
+  DBService.initializeDesktop();
+  
   await NotificationService().init();
 
   runApp(const MyApp());

@@ -3,20 +3,22 @@ class Medicine {
   String name;
   String dosage;
   String time;
+  int days;  
 
   Medicine({
     this.id,
     required this.name,
     required this.dosage,
     required this.time,
+    required this.days,  
   });
 
   Map<String, dynamic> toMap() {
     return {
-      'id': id,
       'name': name,
       'dosage': dosage,
       'time': time,
+      'days': days,  
     };
   }
 
@@ -26,6 +28,7 @@ class Medicine {
       name: map['name'],
       dosage: map['dosage'],
       time: map['time'],
+      days: map['days'],  
     );
   }
 }
